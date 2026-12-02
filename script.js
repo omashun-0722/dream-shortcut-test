@@ -10,7 +10,7 @@ const FIXED_PROMPT_TEMPLATE = `
 // iPhone側で作成するショートカット名と一致させる。
 const SHORTCUT_NAME = "夢占い睡眠取得";
 // 作成・動作確認後に発行したiCloud共有リンクをここに貼り付ける。
-const SHORTCUT_SHARE_URL = "";
+const SHORTCUT_SHARE_URL = "https://www.icloud.com/shortcuts/3757834d00ba4f96b655382d7f178552";
 const homeView = document.querySelector("#home-view");
 const loadingView = document.querySelector("#loading-view");
 const resultView = document.querySelector("#result-view");
